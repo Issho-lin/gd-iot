@@ -1,0 +1,21 @@
+:root {
+  --color-primary: #579cf9;
+  --color-bg-layout: #e5eef7;
+  --color-hover-bg: #CEE0FE;
+
+  --color-table-head: #e7f0ff;
+  --color-table-td-bg: #FBFCFF;
+  --color-table-td-border: #F2F7FB;
+
+  --color-upload-border: #dae9f6;
+  --color-upload-bg: #f2f7fb;
+
+  --color-divider: rgba(96, 138, 221, 0.14);
+
+  --color-border: rgba(5, 5, 5, 0.06);
+}
+
+@media (prefers-color-scheme: dark) {
+  /* :root {
+    } */
+}

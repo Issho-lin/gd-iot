@@ -1,0 +1,354 @@
+@import url('@/style/mixins.less');
+
+.layout-with-left {
+  display: flex;
+  width: 100%;
+  height: calc(100vh - 54px);
+  padding-right: 16px;
+
+  .left {
+    width: 230px;
+    height: 100%;
+    margin-right: 30px;
+    padding-top: 20px;
+    background-color: #f1f5ff;
+    .hideScrollBar();
+
+    :global {
+      .ant-tree {
+        background: transparent;
+
+        .ant-tree-treenode {
+          width: 100%;
+
+          .ant-tree-node-content-wrapper {
+            flex: 1;
+          }
+        }
+
+        .ant-tree-switcher {
+          width: 12px;
+        }
+
+        .level-2 .ant-tree-switcher-noop {
+          width: 2px;
+        }
+      }
+    }
+  }
+
+  .chat {
+    position: relative;
+    display: flex;
+    flex: 1;
+    max-width: calc(100% - 260px);
+    height: calc(100% - 60px);
+    margin-top: 30px;
+    background: #ffffff;
+    border-radius: 14px;
+    box-shadow: 4px 3px 11px 2px rgba(0, 0, 0, 0.04);
+
+    .container {
+      position: relative;
+      flex: 1;
+      max-width: 78%;
+      height: 100%;
+      margin: auto;
+      padding: 40px;
+
+      background-image: url('@/assets/img/chat/bg.png');
+      background-repeat: no-repeat;
+      background-size: 100% 100%;
+
+      .reset {
+        min-width: 100px;
+        height: 34px;
+        color: #579cf9;
+        font-weight: 400;
+        font-size: 14px;
+        font-family: PingFangSC, PingFang SC;
+        background-color: transparent;
+        border: 1px solid #a8cafe;
+        border-radius: 20px;
+
+        span {
+          margin-left: 6px;
+        }
+
+        &:disabled {
+          color: rgba(0, 0, 0, 0.25);
+          border-color: #d9d9d9;
+        }
+      }
+
+      .list {
+        width: 100%;
+        height: calc(100% - 160px);
+        margin: auto;
+        list-style: none;
+        .customScrollBar(4px, #cfdef1, transparent);
+
+        .user {
+          position: relative;
+          width: calc(100% - 130px);
+          margin: auto;
+          margin-bottom: 20px;
+          text-align: right;
+
+          .icon {
+            position: absolute;
+            top: 0;
+            right: -60px;
+            width: 40px;
+            height: 40px;
+            border-radius: 4px;
+
+            img {
+              width: 100%;
+              height: 100%;
+              object-fit: cover;
+              border-radius: 4px;
+            }
+          }
+
+          .msg {
+            display: inline-block;
+            max-width: 93%;
+            padding: 16px 20px;
+            color: #000000;
+            font-weight: 400;
+            font-size: 14px;
+            font-family: PingFangSC-Regular, PingFang SC;
+            line-height: 26px;
+            text-align: left;
+            word-wrap: break-word;
+            background-color: transparent;
+            border: 1px solid #c4dbf2;
+            border-radius: 8px;
+            box-shadow: 4px 2px 4px 0px rgba(0, 0, 0, 0.03);
+          }
+        }
+
+        .robot {
+          position: relative;
+          width: calc(100% - 130px);
+          margin: auto;
+          margin-bottom: 36px;
+          text-align: left;
+
+          p {
+            margin-bottom: 6px;
+          }
+
+          .icon {
+            position: absolute;
+            top: 0;
+            left: -60px;
+            width: 40px;
+            height: 40px;
+            border-radius: 4px;
+
+            img {
+              width: 100%;
+              height: 100%;
+              object-fit: cover;
+              border-radius: 4px;
+            }
+          }
+
+          .msg {
+            position: relative;
+            display: inline-block;
+            max-width: 100%;
+            padding: 16px 20px;
+            color: #000000;
+            font-weight: 400;
+
+            font-size: 14px;
+            font-family: PingFangSC-Regular, PingFang SC;
+            line-height: 26px;
+            text-align: left;
+            background-color: #ffffff;
+            border-radius: 8px;
+            box-shadow: 4px 2px 4px 0px rgba(0, 0, 0, 0.03);
+
+            .iconList {
+              position: absolute;
+              right: 0;
+              bottom: -30px;
+
+              .iconInfo {
+                width: 16px;
+                margin-left: 16px;
+              }
+
+              :global {
+                .iconfont {
+                  position: relative;
+
+                  &:after {
+                    position: absolute;
+                    right: -8px;
+                    bottom: 2px;
+                    display: inline-block;
+                    width: 1px;
+                    height: 12px;
+                    background-color: #608add;
+                    opacity: 0.14;
+                    content: '';
+                  }
+
+                  &:nth-last-of-type(1) {
+                    &:after {
+                      display: none;
+                    }
+                  }
+
+                  &.icon-upvote {
+                    color: #becfe5;
+                    cursor: pointer;
+
+                    &:hover {
+                      color: #579cf9;
+                    }
+                  }
+                }
+              }
+            }
+
+            .codeContent {
+              position: relative;
+
+              .iconList {
+                position: absolute;
+                right: 16px;
+                bottom: 20px;
+
+                :global {
+                  .iconfont {
+                    &.icon-copy,
+                    &.icon-AIsubmit {
+                      color: #fff;
+                      cursor: pointer;
+
+                      &:hover {
+                        color: #579cf9;
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+
+      .input {
+        position: absolute;
+        bottom: 35px;
+        left: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+
+        width: calc(100% - 220px);
+        height: 100px;
+        padding: 16px;
+        background: #ffffff;
+        border-radius: 8px 60px 8px 8px;
+        box-shadow: 4px 3px 4px 0px rgba(0, 0, 0, 0.03);
+
+        transform: translateX(-50%);
+
+        :global {
+          .ant-input {
+            width: calc(100% - 100px);
+            height: 100%;
+            padding: 0;
+            border: none;
+            resize: none;
+            .customScrollBar(4px, RGBA(234, 84, 50, 0.1), transparent);
+          }
+        }
+
+        .send {
+          width: 50px;
+          height: 50px;
+          margin-left: 10px;
+          background-color: #ea5432;
+          background-image: url('@/assets/img/chat/send.png');
+          background-repeat: no-repeat;
+          background-size: 100% 100%;
+          border-radius: 100%;
+        }
+
+        &.disabled {
+          color: rgba(0, 0, 0, 0.25);
+          background-color: rgba(0, 0, 0, 0.04);
+          box-shadow: none;
+          cursor: not-allowed;
+          opacity: 1;
+
+          :global {
+            .ant-input {
+              background-color: transparent;
+            }
+          }
+
+          .send {
+            cursor: not-allowed;
+          }
+        }
+      }
+    }
+
+    .instruction {
+      width: 22%;
+      padding: 38px 30px;
+
+      .item {
+        width: 100%;
+        height: 50%;
+
+        .title {
+          display: flex;
+          align-items: center;
+          height: 22px;
+          margin-bottom: 16px;
+          color: #3b3939;
+          font-weight: 600;
+          font-size: 16px;
+          font-family: PingFangSC, PingFang SC;
+
+          &::before {
+            display: inline-block;
+            width: 4px;
+            height: 15px;
+            margin-right: 8px;
+            background: #608add;
+            content: '';
+          }
+        }
+
+        .content {
+          height: calc(100% - 50px);
+          color: #3b3939;
+          font-weight: 400;
+          font-size: 14px;
+          font-family: PingFangSC, PingFang SC;
+          line-height: 25px;
+          .customScrollBar(4px, #cfdef1, transparent);
+
+          :global {
+            .ant-input {
+              height: 100% !important;
+              padding: 0;
+              border: none;
+              .customScrollBar(4px, #cfdef1, transparent);
+            }
+          }
+        }
+      }
+    }
+  }
+}

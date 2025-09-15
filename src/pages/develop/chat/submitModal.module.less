@@ -1,0 +1,109 @@
+@import url('@/style/mixins.less');
+
+.tip {
+  margin-bottom: 16px;
+  color: #3b3939;
+  font-weight: 400;
+  font-size: 14px;
+  font-family: PingFangSC-Regular, PingFang SC;
+}
+
+.basic {
+  display: flex;
+  height: 50vh;
+
+  .title {
+    margin-bottom: 16px;
+    color: #3b3939;
+    font-weight: 600;
+    font-size: 14px;
+    font-family: PingFangSC-Regular, PingFang SC;
+    text-align: center;
+  }
+
+  .product,
+  .attribute,
+  .type {
+    width: calc((100% - 16px) / 3);
+    height: 100%;
+    margin-right: 8px;
+    padding: 10px 20px 4px;
+    overflow: hidden;
+    background: #f8fafe;
+    border-radius: 6px;
+
+    .productList,
+    .modelList {
+      height: calc(100% - 52px);
+      padding-bottom: 20px;
+      overflow-y: auto;
+      .customScrollBar(4px, #cfdef1, transparent);
+    }
+
+    .productList {
+      height: calc(100% - 100px);
+    }
+  }
+
+  .attribute {
+    .subtitle {
+      margin-top: 12px;
+      margin-bottom: 6px;
+      font-weight: 600;
+      font-size: 14px;
+
+      &:nth-of-type(1) {
+        margin-top: 0px;
+      }
+    }
+
+    :global {
+      .ant-radio-group {
+        width: 100%;
+      }
+    }
+
+    .nodata {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      margin-top: 16px;
+      color: #b3b2b2;
+      font-weight: 400;
+      font-size: 12px;
+      font-family: PingFangSC-Regular, PingFang SC;
+
+      .icon {
+        width: 100px;
+        height: 60px;
+        margin-right: 2px;
+        background: url('@/assets/img/nodata.png');
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: contain;
+      }
+    }
+  }
+
+  .type {
+    margin-right: 0px;
+  }
+}
+
+.debug {
+  padding: 10px 0px;
+  .title {
+    margin-bottom: 12px;
+    font-weight: 600;
+  }
+  :global {
+    .ant-input {
+      width: 100%;
+      margin-bottom: 12px;
+      background: #f8fafe;
+      border: none;
+      border-radius: 4px;
+    }
+  }
+}

@@ -1,0 +1,39 @@
+@import url('@/style/mixins.less');
+
+.delete {
+  .result {
+    margin-bottom: 20px;
+    font-weight: 600;
+    font-size: 16px;
+  }
+  .tip {
+    margin-bottom: 16px;
+  }
+
+  .title {
+    margin-bottom: 10px;
+    font-weight: 600;
+  }
+
+  .content {
+    height: 400px;
+    padding: 20px;
+    overflow-y: auto;
+    background: #f5f7fe;
+    border: none;
+    border-radius: 8px;
+    .customScrollBar();
+
+    .item {
+      width: fit-content;
+      margin-bottom: 8px;
+      padding: 0 14px;
+      color: #006effd7;
+      background: #fff;
+      border-radius: 12px;
+      span {
+        color: #bdbdbd;
+      }
+    }
+  }
+}

@@ -1,0 +1,67 @@
+.rule-left {
+  padding: 20px;
+  background-color: #ffffff;
+  border: 1px solid #dddddd;
+  border-radius: 4px;
+  h3 {
+    margin-bottom: 10px;
+  }
+  .rule-left-content {
+    padding: 20px;
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+    border-radius: 4px;
+    &:first-of-type {
+      margin-bottom: 20px;
+    }
+  }
+}
+.rule-right {
+  padding: 20px;
+  background-color: #ffffff;
+  border: 1px solid #dddddd;
+  border-radius: 4px;
+  h3 {
+    margin-bottom: 10px;
+  }
+  .rule-right-content {
+    padding: 20px;
+    overflow: auto;
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+    border-radius: 4px;
+  }
+  :global(.CodeMirror) {
+    height: 340px;
+  }
+}
+
+.tree_box {
+  overflow: auto;
+  :global(.ant-tree) {
+    background: transparent !important;
+  }
+  :global {
+    .ant-tree-treenode-selected {
+      .ant-tree-title {
+        color: #579cf9;
+      }
+    }
+  }
+}
+
+.rule-form-box {
+  height: calc(100% - 35px);
+  overflow: auto;
+}
+
+.log {
+  margin-bottom: 10px;
+  padding: 10px;
+  line-height: 24px;
+  border: 1px solid #dddddd;
+  border-radius: 4px;
+  &:last-of-type {
+    margin-bottom: 0;
+  }
+}

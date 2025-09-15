@@ -1,0 +1,92 @@
+@import url('@/style/mixins.less');
+
+.shadow {
+  .title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 55px;
+    padding: 0 20px;
+    color: rgba(0, 0, 0, 0.88);
+    font-weight: 600;
+    font-size: 14px;
+    background-color: #e7f0ff;
+    border-radius: 8px 8px 0 0;
+  }
+
+  .desired {
+    display: flex;
+    justify-content: flex-end;
+    margin: 16px 0 26px 0;
+
+    :global {
+      .ant-btn {
+        margin-left: 16px;
+      }
+    }
+  }
+
+  :global {
+    .ant-input {
+      height: 300px;
+      padding: 20px 30px;
+      overflow-y: auto;
+      background: #f9fbff;
+      border: none;
+      border-radius: 0px 0px 8px 8px;
+      .customScrollBar();
+    }
+  }
+}
+
+.setShadow {
+  .propertiesItem {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 16px !important;
+    :global {
+      .ant-form-item {
+        margin-bottom: 0px !important;
+
+        .ant-form-item {
+          margin-bottom: 0px !important;
+
+          &:nth-last-of-type(1) {
+            margin-bottom: 0px !important;
+          }
+        }
+      }
+
+      .ant-space {
+        flex: 1;
+        align-items: flex-start;
+        margin-bottom: 0px !important;
+      }
+
+      .ant-space-item {
+        flex: 1;
+        color: #579cf9;
+        font-size: 15px;
+      }
+
+      .anticon-minus-circle {
+        margin-top: 7px;
+        margin-left: 8px;
+        color: #579cf9;
+        font-size: 18px;
+      }
+
+      .ant-picker {
+        background-color: #fff;
+      }
+    }
+  }
+
+  :global {
+    .ant-btn-block {
+      color: #579cf9;
+      background: #f4f8ff;
+      border-color: #579cf9;
+    }
+  }
+}

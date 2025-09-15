@@ -1,0 +1,139 @@
+@import url('@/style/mixins.less');
+
+.review {
+  position: absolute;
+  width: 100%;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+  background: url('@/assets/img/guide/guideBg.png');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+
+  .contain {
+    width: 90%;
+    height: 96vh;
+    margin: 2vh 5% 2vh 5%;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.3);
+    border-radius: 16px;
+
+    .header {
+      position: relative;
+      width: 100%;
+      margin-bottom: 20px;
+      font-weight: 600;
+      font-size: 18px;
+      text-align: center;
+
+      :global {
+        .ant-btn {
+          position: absolute;
+          top: 0;
+          right: 0;
+        }
+      }
+    }
+
+    .all {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      height: calc(100% - 40px);
+    }
+
+    :global {
+      .ant-upload {
+        width: 100% !important;
+        height: 80px !important;
+      }
+    }
+
+    .main {
+      width: 100%;
+      height: calc(100% - 80px);
+
+      .content {
+        width: 100%;
+        height: calc(100% - 40px);
+
+        .item {
+          position: relative;
+          width: 100%;
+          height: calc((100% - 64px) / 4);
+          margin-bottom: 16px;
+
+          .title {
+            height: 20px;
+            margin-bottom: 10px;
+            font-weight: 600;
+            font-size: 16px;
+          }
+
+          .input {
+            width: 100%;
+            height: calc(100% - 26px);
+            padding: 16px;
+            font-weight: 400;
+            font-size: 14px;
+            white-space: pre-line;
+            background: #f5f7fe;
+            border: none;
+            border-radius: 8px;
+            .customScrollBar(6px, rgb(216, 230, 252), #f5f7fe);
+          }
+
+          .fullPage {
+            position: absolute;
+            top: 0;
+            right: 0;
+            cursor: pointer;
+          }
+
+          .edit {
+            position: absolute;
+            top: 0;
+            right: 26px;
+            cursor: pointer;
+          }
+        }
+      }
+
+      .page {
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        width: 100%;
+        height: 40px;
+      }
+    }
+  }
+}
+
+.fullContent {
+  height: 500px !important;
+  margin-top: 16px;
+  padding: 16px;
+  white-space: pre-line;
+  background: #f5f7fe;
+  border: none;
+  border-radius: 8px;
+  .customScrollBar(6px, rgb(216, 230, 252), #f5f7fe);
+}
+
+:global {
+  .ant-modal-content .ant-input-wrapper {
+    margin-bottom: 12px;
+  }
+}
+
+:global(.CodeMirror) {
+  height: 500px !important;
+
+  &:nth-of-type(2) {
+    display: none;
+  }
+}

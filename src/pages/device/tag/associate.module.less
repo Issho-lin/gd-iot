@@ -1,0 +1,34 @@
+@import url('@/style/mixins.less');
+
+.box {
+  flex: 1;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+
+  :global {
+    .ant-col {
+      border-right: 1px solid rgba(0, 0, 0, 0.06);
+
+      &:last-of-type {
+        border-right: 0;
+      }
+    }
+  }
+
+  .check-body,
+  .checked-body {
+    padding: 20px;
+  }
+}
+
+.main {
+  position: relative;
+  display: flex;
+  margin-bottom: 30px;
+  border: 1px solid #d9d9d9;
+  border-radius: 4px;
+  :global {
+    .ant-table-body {
+      .customScrollBar();
+    }
+  }
+}

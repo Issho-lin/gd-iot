@@ -1,0 +1,210 @@
+{
+  "code": "Modbus",
+  "version": 1,
+  "items": [
+    {
+      "sort": 1,
+      "code": "regType",
+      "name": "操作类型",
+      "required": true,
+      "type": "enum",
+      "typeDesc": {
+        "INPUT_STATUS_R": "离散量输入（只读，0x02）",
+        "COIL_STATUS_R": "线圈状态（只读，0x01）",
+        "COIL_STATUS_RW": "线圈状态（读写，读取0x01，写入0x05）",
+        "COIL_STATUS_MULTI_RW": "线圈状态（读写，读取0x01，写入0x0F）",
+        "COIL_STATUS_W": "线圈状态（只写，0x05）",
+        "COIL_STATUS_MULTI_W": "线圈状态（只写，0x0F）",
+        "HOLDING_REGISTER_R": "保持寄存器（只读，0x03）",
+        "HOLDING_REGISTER_RW": "保持寄存器（读写，读取0x03，写入0x06）",
+        "HOLDING_REGISTER_MULTI_RW": "保持寄存器（读写，读取0x03，写入0x10）",
+        "HOLDING_REGISTER_W": "保持寄存器（只写，0x06）",
+        "HOLDING_REGISTER_MULTI_W": "保持寄存器（只写，0x10）",
+        "INPUT_REGISTER_R": "输入寄存器（只读，0x04）"
+      }
+    },
+    {
+      "sort": 2,
+      "code": "regAddr",
+      "name": "寄存器地址",
+      "required": true,
+      "tips": "寄存器地址范围 1-65536 (PLC组态地址规范)",
+      "type": "int",
+      "typeDesc": {
+        "min": "1",
+        "max": "65536"
+      }
+    },
+    {
+      "sort": 3,
+      "code": "fieldType",
+      "name": "原始数据类型",
+      "required": true,
+      "type": "enum",
+      "typeDesc": {
+        "int16": "int16",
+        "uint16": "uint16",
+        "int32": "int32",
+        "uint32": "uint32",
+        "int64": "int64",
+        "uint64": "uint64",
+        "float": "float",
+        "double": "double",
+        "bool": "bool",
+        "string": "string",
+        "customized_size": "customized size"
+      }
+    },
+    {
+      "sort": 4,
+      "code": "valueRange",
+      "name": "取值范围",
+      "required": false,
+      "type": "range",
+      "typeDesc": {
+        "min": {
+          "sort": 1,
+          "type": "number",
+          "required": false,
+          "typeDesc": {}
+        },
+        "max": {
+          "sort": 2,
+          "type": "number",
+          "required": false,
+          "typeDesc": {}
+        }
+      }
+    },
+    {
+      "sort": 5,
+      "code": "deviceMode",
+      "name": "主从号",
+      "required": true,
+      "type": "enum",
+      "defaultVal": "follwer",
+      "typeDesc": {
+        "leader": "主机",
+        "follwer": "从机"
+      }
+    },
+    {
+      "sort": 6,
+      "code": "swapReg",
+      "name": "交换寄存器顺序",
+      "required": true,
+      "type": "enum",
+      "defaultVal": "0",
+      "typeDesc": {
+        "0": "false",
+        "1": "true"
+      }
+    },
+    {
+      "sort": 7,
+      "code": "swapByteInReg",
+      "name": "交换寄存器内高低字节",
+      "required": true,
+      "type": "enum",
+      "defaultVal": "0",
+      "typeDesc": {
+        "0": "false",
+        "1": "true"
+      }
+    },
+    {
+      "sort": 8,
+      "code": "transferExp",
+      "name": "转换公式",
+      "required": true,
+      "type": "linkCell",
+      "defaultVal": "1",
+      "typeDesc": {
+        "0": {
+          "label": "无",
+          "items": []
+        },
+        "1": {
+          "label": "y=ax+b",
+          "items": [
+            {
+              "sort": 1,
+              "name": "a",
+              "code": "a",
+              "type": "number",
+              "defaultVal": "1",
+              "required": true
+            },
+            {
+              "sort": 2,
+              "name": "b",
+              "code": "b",
+              "type": "number",
+              "defaultVal": "0",
+              "required": true
+            }
+          ]
+        },
+        "2": {
+          "label": "y=ax²+b",
+          "items": [
+            {
+              "sort": 1,
+              "name": "a",
+              "code": "a",
+              "type": "number",
+              "defaultVal": "1",
+              "required": true
+            },
+            {
+              "sort": 2,
+              "name": "b",
+              "code": "b",
+              "type": "number",
+              "defaultVal": "0",
+              "required": true
+            }
+          ]
+        },
+        "3": {
+          "label": "0表示（）；1表示（）",
+          "items": [
+            {
+              "sort": 1,
+              "name": "0",
+              "code": "0",
+              "type": "text",
+              "required": true,
+              "typeDesc": {
+                "regExp": "^[A-Za-z0-9_\\-\\u4e00-\\u9fa5]{1,30}$",
+                "regExpTips": "限中英文及数字，最大30字符"
+              }
+            },
+            {
+              "sort": 2,
+              "name": "1",
+              "code": "1",
+              "type": "text",
+              "required": true,
+              "typeDesc": {
+                "regExp": "^[A-Za-z0-9_\\-\\u4e00-\\u9fa5]{1,30}$",
+                "regExpTips": "限中英文及数字，最大30字符"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "sort": 9,
+      "code": "reportType",
+      "name": "数据上报方式",
+      "required": true,
+      "type": "enum",
+      "typeDesc": {
+        "PERIOD_REPORT": "定时上报",
+        "CHANGE_REPORT": "变化上报"
+      }
+    }
+  ]
+}

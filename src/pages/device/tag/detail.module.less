@@ -1,0 +1,49 @@
+@import url('@/style/mixins.less');
+
+.tabs {
+  .item {
+    display: flex;
+    margin-top: 10px;
+    margin-bottom: 16px;
+
+    .label {
+      min-width: 90px;
+      color: #757171;
+      font-weight: 400;
+      font-size: 14px;
+      font-family: PingFangSC-Regular, PingFang SC;
+    }
+
+    .value {
+      overflow: hidden;
+      color: #191919;
+      font-weight: 400;
+      font-size: 14px;
+      font-family: PingFangSC-Regular, PingFang SC;
+
+      white-space: nowrap;
+      text-overflow: ellipsis;
+    }
+  }
+
+  .search {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    margin: 16px 0 26px 0;
+
+    :global {
+      .ant-btn-primary {
+        margin-left: 10px;
+      }
+    }
+  }
+}
+:global {
+  .ant-table-body {
+    .customScrollBar(6px, #e5e5e5, #ffffff);
+  }
+  .ant-drawer-body {
+    .customScrollBar(6px, #e5e5e5, #ffffff) !important;
+  }
+}

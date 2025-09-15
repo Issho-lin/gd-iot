@@ -1,0 +1,3 @@
+
+VITE_APP_ENV=prod
+VITE_APP_IP=http://10.245.3.128:8888

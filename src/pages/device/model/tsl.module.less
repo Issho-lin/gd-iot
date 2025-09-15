@@ -1,0 +1,23 @@
+@import url('@/style/mixins.less');
+.tsl {
+  .tip {
+    margin-bottom: 16px;
+  }
+
+  .title {
+    margin-bottom: 10px;
+    font-weight: 600;
+  }
+
+  :global {
+    .ant-input {
+      height: 400px;
+      padding: 20px;
+      overflow-y: auto;
+      background: #f5f7fe;
+      border: none;
+      border-radius: 8px;
+      .customScrollBar();
+    }
+  }
+}

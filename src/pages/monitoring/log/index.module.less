@@ -1,0 +1,47 @@
+@import url('@/style/mixins.less');
+
+.logDetail {
+  .item {
+    display: flex;
+    width: 90%;
+    margin-top: 10px;
+    margin-bottom: 16px;
+
+    .label {
+      min-width: 90px;
+      color: #757171;
+      font-weight: 400;
+      font-size: 14px;
+      font-family: PingFangSC-Regular, PingFang SC;
+      text-align: right;
+    }
+
+    .value {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      width: 88%;
+      margin-left: 6px;
+      color: #191919;
+      font-weight: 400;
+      font-size: 14px;
+      font-family: PingFangSC-Regular, PingFang SC;
+      .content {
+        max-width: 88%;
+      }
+
+      .copy {
+        width: 40px;
+        color: rgb(24, 144, 255);
+        cursor: pointer;
+      }
+    }
+  }
+}
+
+.search {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  margin: 16px 0 26px 0;
+}

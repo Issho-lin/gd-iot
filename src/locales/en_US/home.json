@@ -1,0 +1,20 @@
+{
+  "$请选择项目$": "Please Select a Project",
+  "$当日$": "Today",
+  "$查看详情$": "View Details",
+  "$个$": "Units",
+  "$设备总量（个）$": "Total Number of Devices (Units)",
+  "$在线设备总量（个）$": "Total Number of Online Devices (Units)",
+  "$设备在线率$": "Device Online Rate",
+  "$告警设备总量（个）$": "Total Number of Alarm Devices (Units)",
+  "$设备接入情况$": "Device Access Status",
+  "$新增设备趋势$": "New Device Trend",
+  "$设备趋势$": "Device Trend",
+  "$实时在线$": "Real-time Online",
+  "$7日运营情况$": "7-day Operation Status",
+  "$设备告警率$": "Device Alarm Rate",
+  "$新增告警趋势$": "New Alarm Trend",
+  "$告警趋势$": "Alarm Trend",
+  "$新增场景联动趋势$": "New Scene Linkage Trend",
+  "$场景联动趋势$": "Scene Linkage Trend"
+}

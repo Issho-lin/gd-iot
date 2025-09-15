@@ -1,0 +1,99 @@
+.alarmRule {
+  :global {
+    .ant-radio-group {
+      .ant-radio-wrapper {
+        margin-right: 10px;
+
+        span {
+          position: relative;
+          min-width: 114px;
+          height: 42px;
+          overflow: hidden;
+          color: #84adf3;
+          font-weight: 400;
+          font-size: 14px;
+          font-family: PingFangSC-Regular, PingFang SC;
+          line-height: 42px;
+          text-align: center;
+          background: #e7f0ff;
+          background: #f8fafe;
+          border-radius: 6px;
+        }
+
+        &.ant-radio-wrapper-disabled {
+          span {
+            color: rgba(0, 0, 0, 0.25);
+            background-color: rgba(0, 0, 0, 0.04);
+            border-color: #d9d9d9;
+            box-shadow: none;
+            cursor: not-allowed;
+            opacity: 1;
+          }
+        }
+      }
+
+      .ant-radio-wrapper-checked {
+        span {
+          position: relative;
+          color: #ffffff;
+          background: #579cf9;
+          border: 1px solid #84adf3;
+
+          &::before {
+            position: absolute;
+            right: -16px;
+            bottom: -2px;
+            z-index: 1;
+            display: block;
+            width: 36px;
+            height: 14px;
+            background: #f8fafe;
+            transform: rotate(135deg);
+            content: '';
+          }
+
+          &::after {
+            position: absolute;
+            right: -1px;
+            bottom: 16px;
+            z-index: 2;
+            display: block;
+            width: 12px;
+            height: 8px;
+            color: #579cf9;
+            transform: scale(0.8);
+            content: '✔';
+          }
+        }
+
+        &.ant-radio-wrapper-disabled {
+          span {
+            color: rgba(0, 0, 0, 0.3);
+            background-color: rgba(0, 0, 0, 0.1);
+
+            &::after {
+              color: rgba(0, 0, 0, 0.3);
+            }
+          }
+        }
+      }
+
+      .ant-radio {
+        display: none;
+      }
+    }
+
+    .ant-btn-primary {
+      height: 42px !important;
+    }
+
+    .ant-row {
+      margin-top: 6px;
+      margin-bottom: 20px;
+    }
+
+    .ant-drawer .ant-drawer-wrapper-body {
+      padding: 60px;
+    }
+  }
+}

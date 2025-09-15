@@ -1,0 +1,72 @@
+.interface {
+  width: calc(100% - 32px);
+  height: calc(100vh - 64px - 32px);
+  margin: 16px;
+  padding: 20px;
+  overflow: auto;
+
+  background-image: url('@/assets/img/InterfaceManage_bg.png');
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  border-radius: 12px;
+
+  .content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    height: calc(100vh - 266px);
+    .info {
+      width: 250px;
+      text-align: center;
+      .logo {
+        margin-bottom: 20px;
+        :global {
+          .ant-upload {
+            width: 160px;
+            height: 160px;
+            overflow: hidden;
+          }
+
+          .ant-upload-list-item-container {
+            display: none;
+          }
+
+          .ant-upload-picture-circle-wrapper img {
+            border-radius: 0;
+          }
+
+          .ant-upload-select {
+            background-color: #fff !important;
+
+            .icon-add {
+              color: #bcddff;
+              font-size: 26px;
+            }
+          }
+        }
+      }
+
+      .title {
+        width: 100%;
+        :global {
+          .ant-input {
+            display: inline-block;
+            width: 100%;
+            margin-bottom: 10px;
+            border: 1px solid rgba(130, 190, 249, 0.48);
+
+            border-radius: 4px;
+          }
+
+          .ant-btn {
+            width: 100%;
+            background: linear-gradient(148deg, #9bd2f9 0%, #579cf9 100%);
+            border-radius: 12px;
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,51 @@
+.status {
+  display: flex;
+  align-items: center;
+  color: #101010;
+  &::before {
+    width: 8px;
+    height: 8px;
+    margin-right: 8px;
+    border-radius: 50%;
+    content: '';
+  }
+  &.green {
+    &::before {
+      background-color: #55d08b;
+    }
+  }
+  &.yellow {
+    &::before {
+      background-color: #ffd684;
+    }
+  }
+  &.red {
+    &::before {
+      background-color: #f3463d;
+    }
+  }
+
+  &.blue {
+    &::before {
+      background-color: #dbe8fd;
+    }
+  }
+
+  &.orange {
+    &::before {
+      background-color: #ff9c35;
+    }
+  }
+
+  &.purple {
+    &::before {
+      background-color: #8f65ec;
+    }
+  }
+  &.grey {
+    // color: #9a9a9a;
+    &::before {
+      background-color: #d8d8d8;
+    }
+  }
+}

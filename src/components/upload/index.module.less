@@ -1,0 +1,26 @@
+.uploader-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  background-color: var(--color-upload-bg);
+  border: 1px dashed var(--color-upload-border);
+  border-radius: 8px;
+
+  span {
+    display: flex;
+    align-items: center;
+  }
+}
+
+:global {
+  .ant-upload-picture-circle-wrapper {
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 50%;
+    }
+  }
+}

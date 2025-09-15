@@ -1,0 +1,83 @@
+/* ----------------------------------echart-tooltip-------------------------------- */
+.ec-tooltip-wrapper {
+  position: relative;
+  display: inline-block;
+  min-width: 138px;
+  padding: 10px 16px;
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 6px;
+  box-shadow: 1px 2px 5px 0px rgba(0, 0, 0, 0.24);
+
+  &.version_2 {
+    .ec-tooltip-title {
+      color: #333333;
+      font-weight: 600;
+      font-size: 14px;
+    }
+
+    .ec-tooltip-label-wrapper {
+      justify-content: flex-start;
+      .ec-tooltip-label {
+        margin-right: 6px;
+      }
+    }
+
+    .ec-tooltip-point {
+      width: 0px;
+    }
+  }
+}
+
+.ec-tooltip-title {
+  margin-bottom: 5px;
+  color: #3c3c3c;
+  font-weight: 400;
+  font-size: 12px;
+  font-family: PingFangSC-Regular, PingFang SC;
+}
+
+.ec-tooltip-label-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 5px;
+
+  &:nth-of-type(1) {
+    margin-top: 0px;
+  }
+}
+
+.ec-tooltip-label {
+  color: #3c3c3c;
+  font-weight: 400;
+  font-size: 12px;
+  font-family: PingFangSC-Regular, PingFang SC;
+}
+
+.ec-tooltip-text {
+  color: #3c3c3c;
+  font-weight: 400;
+  font-size: 12px;
+  font-family: PingFangSC-Regular, PingFang SC;
+}
+
+.ec-tooltip-point {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin-right: 4px;
+  border-radius: 8px;
+}
+
+// .ec-tooltip-arrow-down {
+//   position: relative;
+//   bottom: -6px;
+//   left: 50%;
+//   width: 10px;
+//   height: 10px;
+
+//   background-color: #fff;
+//   border-right: 1px solid rgba(0, 0, 0, 0.24);
+//   border-bottom: 1px solid rgba(0, 0, 0, 0.24);
+//   transform: translate(-50%, 50%) rotate(45deg);
+// }

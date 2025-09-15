@@ -1,0 +1,145 @@
+:global {
+  .license-uploader {
+    .ant-upload-select {
+      width: 100% !important;
+      height: 40px !important;
+      margin-bottom: 0 !important;
+      padding: 0 !important;
+      color: #3b3939 !important;
+      font-size: 18px;
+      background-color: transparent !important;
+      border: none !important;
+    }
+
+    .ant-upload {
+      height: 40px !important;
+    }
+  }
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  height: 54px;
+  padding: 0 10px;
+
+  background: url('@/assets/img/login/bgHeader.png');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 110% 150%;
+
+  .header-left {
+    display: flex;
+    align-items: center;
+    padding-left: 10px;
+    cursor: pointer;
+
+    .logo-container {
+      display: flex;
+      max-height: 54px;
+      margin-right: 10px;
+
+      .img {
+        display: inline-block;
+        max-width: 116px;
+        max-height: 40px;
+        margin-right: 8px;
+        // background-image: url('@/assets/img/login/bgLogo.png');
+        // background-repeat: no-repeat;
+        // background-position: center;
+        // background-size: contain;
+      }
+    }
+
+    .name {
+      height: 18px;
+      padding-left: 16px;
+      color: #252525;
+      font-weight: 600;
+      font-size: 14px;
+      font-family: PingFangSC-Semibold, PingFang SC;
+      font-family: PingFangSC-Semibold, PingFang SC;
+      line-height: 18px;
+      // border-left: 2px solid #bfbccf;
+    }
+  }
+
+  .header-right {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-right: 16px;
+    color: #252525;
+    font-weight: 400;
+
+    font-size: 14px;
+    font-family: PingFangSC-Regular, PingFang SC;
+    cursor: pointer;
+
+    .icon {
+      margin-right: 10px;
+    }
+
+    .username {
+      display: flex;
+      align-items: center;
+
+      .text {
+        margin-left: 8px;
+      }
+    }
+
+    :global {
+      .icon-dropdown {
+        margin-left: 8px;
+      }
+    }
+  }
+}
+
+:global {
+  .user-overlay {
+    min-width: 160px;
+    .ant-dropdown-menu {
+      border-radius: 6px;
+      .ant-dropdown-menu-item {
+        padding-left: 13px;
+        line-height: 20px;
+        .ant-dropdown-menu-title-content {
+          a,
+          div {
+            display: inline-block;
+            padding: 10px 10px 10px 0px;
+            color: #3b3939;
+            font-size: 14px;
+          }
+        }
+        .ant-dropdown-menu-item-icon {
+          margin-right: 12px;
+          color: #787878;
+        }
+      }
+    }
+  }
+}
+
+.version-item {
+  margin-top: 20px;
+  padding: 20px;
+  background-color: #f8fafc;
+  border-radius: 12px;
+  .version-name {
+    margin-bottom: 12px;
+    font-weight: 600;
+    font-size: 24px;
+  }
+  .version-text {
+    display: flex;
+    line-height: 36px;
+  }
+  .version-label {
+    width: 140px;
+  }
+}
